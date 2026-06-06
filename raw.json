@@ -1,0 +1,83 @@
+{
+  "action": "dailyRaw",
+  "version": 1,
+  "status": "nightData",
+  "gate": "iosGateA",
+  "dayId": "2026-02-06",
+  "source": "ios",
+  "source_timezone": "Asia/Karachi",
+  "userId": "USER_ID",
+  "device": { "model": "iPhone" },
+  "generatedAtISO": "2026-02-06T03:30:00Z",
+  "utc_range": null,
+
+  "summary": {
+    "rhr_bpm": null,
+    "hrv_sdnn_ms_median": null,
+    "rr_cpm_median": null,
+    "steps_total": null,
+    "daylight_seconds_total": null,
+    "sleep_efficiency_pct": 84.2,
+    "rem_pct": 19.3
+  },
+
+  "raw": {
+    "heartRate": [],
+    "hrv_sdnn_ms": [],
+    "respiratoryRate": [],
+    "steps": [],
+    "daylightSeconds": [],
+    "sleep": [
+      { "startTS": "2026-02-05T18:25:00Z", "endTS": "2026-02-05T19:10:00Z", "stage": "inBed" }
+    ]
+  },
+
+  "sleepDetails": {
+    "sleepEpisode": {
+      "start": "2026-02-05T18:25:00Z",
+      "end": "2026-02-05T22:25:00Z",
+      "durationMinutes": 240
+    },
+
+    "motion": {
+      "activeMovementTotalMinutes": 26,
+      "wakeEpisodes": [
+        {
+          "start": "2026-02-05T20:12:00Z",
+          "end": "2026-02-05T20:16:30Z",
+          "durationSeconds": 270
+        }
+      ]
+    },
+
+    "steps": {
+      "totalStepsNightWindow": 180,
+      "maxStepsInAny15MinSpan": 62,
+      "stepSpans15Min": [
+        { "start": "2026-02-05T22:45:00Z", "end": "2026-02-05T23:00:00Z", "steps": 62 }
+      ]
+    },
+
+    "charging": {
+      "unplugSegments": [
+        {
+          "unplugAt": "2026-02-05T21:10:00Z",
+          "plugAt": "2026-02-05T21:13:30Z",
+          "durationSeconds": 210
+        }
+      ],
+      "summary": {
+        "unplugSecondsTotal": 840,
+        "longestUnplugSeconds": 630,
+        "plugUnplugCycles": 2
+      }
+    },
+
+    "appUsage": {
+      "durationMinutes": 34
+    }
+  },
+
+  "name": "",
+  "checksum": "SOME_CHECKSUM"
+}
